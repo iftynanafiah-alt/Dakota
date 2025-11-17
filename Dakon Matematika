@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPK Dakon Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎮 Game Interaktif KPK Dakon </h1>
+    <p>Tentukan Kelipatan Persekutuan Terkecil (KPK) dari dua bilangan.</p>
+
+    <div id="controls">
+        <label for="numA">Bilangan A:</label>
+        <input type="number" id="numA" value="4" min="2" max="20">
+
+        <label for="numB">Bilangan B:</label>
+        <input type="number" id="numB" value="6" min="2" max="20">
+
+        <button onclick="startGame()">Mulai Permainan</button>
+        <button onclick="resetGame()">Ulangi</button>
+
+        <h2 id="result">Hasil KPK: Belum ditemukan</h2>
+    </div>
+
+    <hr>
+
+    <div id="dakon-board">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
